@@ -1,8 +1,26 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.ilya1997marshal_creator.twa",
-        "sha256_cert_fingerprints": ["6C:C4:44:5E:18:55:1F:53:47:06:47:13:96:62:DD:0E:07:A3:92:77:80:6E:B0:B4:67:E0:68:DF:29:65:5E:3B"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ilya1997marshal_creator.twa",
+      "sha256_cert_fingerprints": [
+        "6C:C4:44:5E:18:55:1F:53:47:06:47:13:96:62:DD:0E:07:A3:92:77:80:6E:B0:B4:67:E0:68:DF:29:65:5E:3B"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ilya1997marshal_creator.ctai",
+      "sha256_cert_fingerprints": [
+        "64:DA:89:EF:9F:9F:D4:F1:55:4F:58:C1:83:86:FB:14:54:D3:C2:A0:F4:45:47:6E:FB:90:16:0C:85:12:99:20"
+      ]
+    }
+  }
+]
